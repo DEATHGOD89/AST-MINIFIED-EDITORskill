@@ -1,0 +1,4 @@
+#!/usr/bin/env node
+const path = require('path');
+process.env.NODE_PATH = path.resolve(__dirname, '..') + path.delimiter + (process.env.NODE_PATH || '');
+require('../src/cli/index');

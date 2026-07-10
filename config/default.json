@@ -1,0 +1,21 @@
+{
+  "parser": "babel",
+  "minify": true,
+  "backup": true,
+  "validate": true,
+  "validator": {
+    "syntax": true,
+    "semantic": true,
+    "runtime": false,
+    "output": true
+  },
+  "cache": {
+    "enabled": true,
+    "ttl": 3600000,
+    "maxSize": 100
+  },
+  "backup": {
+    "directory": ".backups",
+    "maxVersions": 5
+  }
+}
